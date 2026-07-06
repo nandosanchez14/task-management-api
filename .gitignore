@@ -1,0 +1,63 @@
+## Ignore Visual Studio/Rider temporary files
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+x64/
+x86/
+build/
+bld/
+out/
+*.d.ts
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!**/packages/repositories.config
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## .NET Core
+project.lock.json
+project.fragment.lock.json
+
+## Entity Framework migrations - keep migrations, ignore snap files
+*.dbmdl
+*.jfm
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+
+## Logs
+logs/
+*.log
+npm-debug.log*
+
+## OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Rider
+.idea/
+
+## Secrets - NEVER commit these
+appsettings.Development.json
+appsettings.Production.json
+*secrets*
+*.pfx
+*.p12
