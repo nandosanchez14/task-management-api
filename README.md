@@ -1,11 +1,12 @@
 # Task Management API
 
+[![CI](https://github.com/nandosanchez14/task-management-api/actions/workflows/ci.yml/badge.svg)](https://github.com/nandosanchez14/task-management-api/actions/workflows/ci.yml)
 ![.NET](https://img.shields.io/badge/.NET-9.0-512BD4?style=flat&logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-12-239120?style=flat&logo=csharp)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-2022-CC2927?style=flat&logo=microsoftsqlserver)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
-A production-ready **RESTful Task Management API** built with **ASP.NET Core 9**, demonstrating clean architecture principles, JWT authentication, repository pattern and full Swagger documentation.
+A portfolio project: a **RESTful Task Management API** built with **ASP.NET Core 9**, demonstrating clean architecture principles, JWT authentication, repository pattern and full Swagger documentation. Built solo as a backend-skills showcase — not a project with production traffic — but built the way I'd build one: layered, tested, and CI-checked on every push.
 
 > Built by **Fernando Sanchez** · [LinkedIn](https://www.linkedin.com/in/fernando-sanchez-hartwig-8a424b220)
 
@@ -18,7 +19,7 @@ A production-ready **RESTful Task Management API** built with **ASP.NET Core 9**
 - 🏗️ **Clean Architecture** – Controller → Service → Repository separation of concerns
 - 🗄️ **Entity Framework Core** – Code-first migrations with SQL Server
 - 📑 **Swagger / OpenAPI** – Interactive API docs out of the box
-- ✅ **Unit Tests** – xUnit test suite for service layer
+- ✅ **Unit Tests** – 10 xUnit tests covering the task and auth service layers (happy paths + edge cases), run on every push via CI
 - 🛡️ **Global Error Handling** – Consistent error responses via middleware
 - 📦 **DTOs + Validation** – Input validation with data annotations
 
